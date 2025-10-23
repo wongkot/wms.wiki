@@ -1,2 +1,2 @@
-Welcome to the WMS wiki!
-The following topics will show all the basics of each feature
+Welcome to the WMS wiki.  
+This documentation provides a quick guide to all the core features and functions available on each page.
